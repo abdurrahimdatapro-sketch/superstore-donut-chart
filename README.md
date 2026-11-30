@@ -59,7 +59,7 @@ superstore-donut-chart/
 
 ## Interactive Visualization
 
-**Tableau Public:** **Tableau Public:** [View Interactive Superstore Donut Chart](https://public.tableau.com/app/profile/abdur.rahim5381/viz/SuperstoreSalesbyCategoryDonutChart/Sheet1)
+**Tableau Public:** [View Interactive Superstore Donut Chart](https://public.tableau.com/app/profile/abdur.rahim5381/viz/SuperstoreSalesbyCategoryDonutChart/Sheet1)
 ## Project Type
 
 Independent learning and portfolio project.
